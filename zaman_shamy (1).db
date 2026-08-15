@@ -1,0 +1,51 @@
+ZAMAN SHAMY API — ОҢДОЛГОН ВЕРСИЯ
+
+1. VS Code'до ушул папканы ач.
+2. Terminal ач.
+3. Иштет:
+   python app.py
+4. Браузер:
+   http://127.0.0.1:5000
+
+API:
+
+СТУДЕНТТЕР
+GET     /api/students
+POST    /api/students
+GET     /api/students/1
+PUT     /api/students/1
+DELETE  /api/students/1
+
+МУГАЛИМДЕР
+GET     /api/teachers
+POST    /api/teachers
+GET     /api/teachers/1
+PUT     /api/teachers/1
+DELETE  /api/teachers/1
+
+КАБЫЛ АЛУУ АРЫЗДАРЫ
+GET     /api/applications
+POST    /api/applications
+GET     /api/applications/1
+PUT     /api/applications/1
+DELETE  /api/applications/1
+
+ДОКУМЕНТТЕР
+GET     /api/documents
+POST    /api/documents
+GET     /api/documents/1
+PUT     /api/documents/1
+DELETE  /api/documents/1
+
+Текшерүү:
+GET /api/health
+
+JSON мисалы (студент):
+{
+  "full_name": "Исамидинов Медербек Олжобаевич",
+  "course": "1-курс",
+  "phone": "+996 700 123 456",
+  "parent_info": "Ата-энеси"
+}
+
+Эскертүү: бул версия Python стандарттык китепканасын жана SQLite колдонот. Flask орнотуунун кереги жок.
